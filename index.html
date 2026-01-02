@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Furious 7 - Film Review</title>
+    <style>
+        /* CSS untuk tampilan keren dan menarik */
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(135deg, #1e3c72, #2a5298);
+            color: white;
+            overflow-x: hidden;
+        }
+        header {
+            text-align: center;
+            padding: 50px 20px;
+            background: rgba(0, 0, 0, 0.7);
+            box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+        }
+        header h1 {
+            font-size: 3em;
+            margin: 0;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.7);
+        }
+        nav {
+            background-color: #020617;
+            padding: 10px;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 10;
+        }
+        nav a {
+            color: #e5e7eb;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        nav a:hover {
+            color: #e55a2b;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        .section {
+            margin-bottom: 40px;
+            padding: 20px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+            transition: transform 0.3s ease;
+        }
+        .section:hover {
+            transform: scale(1.02);
+        }
+        .poster {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+        .poster img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 0px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+        }
+        .cast {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+        }
+        .cast-member {
+            text-align: center;
+            width: 150px;
+        }
+        .cast-member img {
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin-bottom: 10px;
+        }
+        .facts-container {
+            border-radius: 10px;
+            padding: 40px;
+        }
+        .fact-item {
+            margin-bottom: 25px;
+            padding-left: 20px;
+            border-left: 3px solid #ffffff;
+        }
+        .fact-item h3 {
+            color: #ffffff;
+            margin-bottom: 10px;
+        }
+        button {
+            background: #ff6b35;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 1em;
+            transition: background 0.3s ease;
+        }
+        button:hover {
+            background: #e55a2b;
+        }
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: rgba(0, 0, 0, 0.8);
+            margin-top: 40px;
+        }
+        .hidden {
+            display: none;
+        }
+        /* Animasi untuk elemen */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .fade-in {
+            animation: fadeIn 1s ease-in-out;
+        }
+    </style>
+</head>
+<body>
+    <!-- Banner -->
+    <header>
+        <h1>Furious 7</h1>
+        <p>Film aksi penuh adrenalin dari seri Fast & Furious</p>
+    </header>
+    
+    <!-- Navigasi/Menu -->
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="form.html">Form</a>
+    </nav>
+
+    <!-- Content -->
+    <div class="container">
+        <section class="section poster fade-in">
+            <h2>Poster Film</h2>
+            <img src="https://upload.wikimedia.org/wikipedia/en/b/b8/Furious_7_poster.jpg" alt="Poster Furious 7" />
+        </section>
+
+        <section class="section fade-in">
+            <h2>Sinopsis</h2>
+            <p>Furious 7 adalah film aksi tahun 2015 yang disutradarai oleh James Wan. Film ini mengikuti kisah Dominic Toretto (Vin Diesel) dan timnya yang menghadapi ancaman dari Deckard Shaw (Jason Statham), saudara dari Owen Shaw yang pernah mereka kalahkan. Dengan aksi balapan mobil ekstrem, pertarungan intens, dan plot yang penuh kejutan, film ini menjadi salah satu yang paling sukses dalam seri Fast & Furious. Durasi film sekitar 137 menit, dengan rating PG-13.</p>
+            <button id="toggleSynopsis">Baca Lebih Lanjut</button>
+            <div id="extraSynopsis" class="hidden">
+                <p>Film ini juga menandai penampilan terakhir Paul Walker sebagai Brian O'Conner, dengan adegan yang diambil setelah kematiannya. Furious 7 meraup lebih dari $1.5 miliar di box office global, menjadikannya salah satu film terlaris sepanjang masa.</p>
+            </div>
+        </section>
+
+        <section class="section fade-in">
+            <h2>Fakta</h2>
+            <div class="facts-container">
+                <div class="fact-item">
+                    <h3>Penghormatan untuk Paul Walker</h3>
+                    <p>Setelah kematian Paul Walker, produksi film dihentikan sementara. Adegan yang belum selesai difilmkan menggunakan body double (saudara Paul Walker, Caleb dan Cody) dan teknologi CGI.</p>
+                </div>
+                <div class="fact-item">
+                    <h3>Lagu Tema "See You Again"</h3>
+                    <p>Lagu "See You Again" oleh Wiz Khalifa ft. Charlie Puth dibuat khusus sebagai penghormatan untuk Paul Walker. Lagu ini menjadi hit internasional dan memenangkan beberapa penghargaan.</p>
+                </div>
+                <div class="fact-item">
+                    <h3>Adegan Mobil Terbang</h3>
+                    <p>Adegan ikonik di mana mobil melompat dari satu gedung pencakar langit ke gedung lainnya di Abu Dhabi difilmkan menggunakan kombinasi stunt praktis dan efek CGI.</p>
+                </div>
+                <div class="fact-item">
+                    <h3>Koleksi Mobil Mewah</h3>
+                    <p>Film ini menampilkan lebih dari 300 mobil, termasuk Lykan Hypersport senilai $3,4 juta yang hanya diproduksi 7 unit di dunia.</p>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2025 Firman Indra Wiguna (251011700321) | 01SIFP005 | UAS Pemrograman Web 1</p>
+    </footer>
+
+    <script>
+        // JavaScript untuk interaktivitas
+        document.getElementById('toggleSynopsis').addEventListener('click', function() {
+            const extra = document.getElementById('extraSynopsis');
+            if (extra.classList.contains('hidden')) {
+                extra.classList.remove('hidden');
+                this.textContent = 'Sembunyikan';
+            } else {
+                extra.classList.add('hidden');
+                this.textContent = 'Baca Lebih Lanjut';
+            }
+        });
+
+        // Animasi fade-in saat scroll
+        window.addEventListener('scroll', function() {
+            const sections = document.querySelectorAll('.fade-in');
+            sections.forEach(section => {
+                const rect = section.getBoundingClientRect();
+                if (rect.top < window.innerHeight - 100) {
+                    section.style.opacity = '1';
+                    section.style.transform = 'translateY(0)';
+                }
+            });
+        });
+    </script>
+</body>
+</html>

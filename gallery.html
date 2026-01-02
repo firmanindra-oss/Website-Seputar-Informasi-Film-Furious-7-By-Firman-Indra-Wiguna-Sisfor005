@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery - Furious 7</title>
+    <style>
+        /* CSS sama seperti index.html untuk konsistensi */
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(135deg, #1e3c72, #2a5298);
+            color: white;
+            overflow-x: hidden;
+        }
+        header {
+            text-align: center;
+            padding: 50px 20px;
+            background: rgba(0, 0, 0, 0.7);
+            box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+        }
+        header h1 {
+            font-size: 3em;
+            margin: 0;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.7);
+        }
+        nav {
+            background-color: #020617;
+            padding: 10px;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 10;
+        }
+        nav a {
+            color: #e5e7eb;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        nav a:hover {
+            color: #e55a2b;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+        }
+        .gallery-item {
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 10px;
+            padding: 20px;
+            text-align: center;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+        }
+        .gallery-item img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 10px;
+            margin-bottom: 10px;
+        }
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: rgba(0, 0, 0, 0.8);
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+    <!-- Banner -->
+    <header>
+        <h1>Gallery Furious 7</h1>
+        <p>Kumpulan gambar/foto pemain dari film Furious 7</p>
+    </header>
+    
+    <!-- Navigasi/Menu -->
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="form.html">Form</a>
+    </nav>
+
+    <!-- Content -->
+    <div class="container">
+        <section class="gallery">
+            <div class="gallery-item">
+                <img src="https://upload.wikimedia.org/wikipedia/en/b/b8/Furious_7_poster.jpg" alt="Poster Furious 7" />
+                <h3>Poster Utama</h3>
+                <p>Poster resmi film Furious 7 yang menampilkan Dominic Toretto dan timnya dalam aksi balapan.</p>
+            </div>
+            <div class="gallery-item">
+                <img src="gambaruas1.jpeg" alt="Vin Diesel" />
+                <h3>Vin Diesel</h3>
+                <p>Vin Diesel memerankan Dominic Toretto, pemimpin tim yang tangguh dan penuh loyalitas.</p>
+            </div>
+            <div class="gallery-item">
+                <img src="gambaruas2.jpeg" alt="Paul Walker" />
+                <h3>Paul Walker</h3>
+                <p>Paul Walker sebagai Brian O'Conner, agen FBI yang bergabung dengan tim Dominic.</p>
+            </div>
+            <div class="gallery-item">
+                <img src="gambaruas3.jpeg" alt="Dwayne Johnson" />
+                <h3>Dwayne Johnson</h3>
+                <p>Dwayne Johnson sebagai Luke Hobbs, agen DSS yang kuat dan berotot.</p>
+            </div>
+            <div class="gallery-item">
+                <img src="gambaruas4.jpeg" alt="Jason Statham" />
+                <h3>Jason Statham</h3>
+                <p>Jason Statham sebagai Deckard Shaw, antagonis utama yang haus balas dendam.</p>
+            </div>
+            <div class="gallery-item">
+                <img src="gambaruas5.jpeg" alt="Jason Statham" />
+                <h3>Jordana Brewster</h3>
+                <p>Jordana Brewster sebagai Mia Toretto, adik Dominic Toretto dan istri Brian O'Conner.</p>
+            </div>
+            <div class="gallery-item">
+                <img src="gambaruas6.jpeg" alt="Jason Statham" />
+                <h3>Michelle Rodriguez</h3>
+                <p>Michelle Rodriguez sebagai Letty Ortiz, istri Dominic Toretto yang taguh dan independen.</p>
+            </div>
+            <div class="gallery-item">
+                <img src="gambaruas7.jpeg" alt="Jason Statham" />
+                <h3>Nathalie Emmanuel</h3>
+                <p>Nathalie Emmanuel sebagai Ramsey, seorang hacker jenius pencipta sistem "God's Eye".</p>
+            </div>
+            <div class="gallery-item">
+                <img src="gambaruas8.jpeg" alt="Jason Statham" />
+                <h3>Tyrese Gibson</h3>
+                <p>Tyrese Gibson sebagai Roman Pearce, anggota tim yang humoris dan cerewet.</p>
+            </div>
+            <div class="gallery-item">
+                <img src="gambaruas9.jpeg" alt="Jason Statham" />
+                <h3>Ludacris</h3>
+                <p>Ludacris sebagai Tej Parker, ahli teknologi dan strategi tim.</p>
+            </div>
+            <div class="gallery-item">
+                <img src="gambaruas10.jpeg" alt="Jason Statham" />
+                <h3>Kurt Russel</h3>
+                <p>Kurt Russel sebagai Mr.Nobody, agen rahasia pemerintah yang misterius.</p>
+            </div>
+        </section>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2025 Firman Indra Wiguna (251011700321) | 01SIFP005 | UAS Pemrograman Web 1</p>
+    </footer>
+</body>
+</html>
